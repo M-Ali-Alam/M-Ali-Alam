@@ -15,9 +15,9 @@
 
 ## 👋 Hi, I'm Ali
 
-I build machine-learning systems that are **measured honestly** and that someone else can **repeat**, and I like taking them from a research prototype to something that actually runs. My focus is **MLOps** and **agentic AI**; my research is on multimodal models (audio and text) for mental-health screening. Before my Master's I built production APIs for a fintech platform with more than a million users.
+I'm an AI engineer working on **MLOps** and **agentic AI**. I design, evaluate and ship machine-learning systems, with a focus on **reproducible experiments** and reliable delivery. My research is on multimodal models (audio and text) for mental-health screening. Before my Master's, I built and maintained production APIs for a fintech platform with more than a million users.
 
-> 🎯 **Open to** internships, working-student roles and Master's-thesis topics in Germany (ML engineering, MLOps, applied AI). Available from **1 February 2027**, happy to relocate.
+> 🎯 **Actively looking** for my next step in **MLOps, robotics or agentic software engineering**: an internship, a Master's thesis or a full-time role.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
