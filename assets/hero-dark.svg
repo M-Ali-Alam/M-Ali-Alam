@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Muhammad Ali Alam, AI Engineer, MLOps and Agentic AI">
+<title>Muhammad Ali Alam - AI Engineer | MLOps | Agentic AI</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#14204a"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow" cx=".78" cy=".45" r=".55"><stop offset="0" stop-color="#a78bfa" stop-opacity=".28"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1200" height="320" rx="18"/></clipPath>
+</defs>
+<style>
+text{font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif}
+.e{stroke:#4a5bb0;stroke-width:1.3;stroke-dasharray:3 7;opacity:.85;animation:flow 3s linear infinite}
+.n{fill:#7dd3fc;animation:pulse 3.4s ease-in-out infinite}
+.t{opacity:0;animation:cyc 12s infinite both}
+.t1{opacity:1} .t2{animation-delay:4s} .t3{animation-delay:8s}
+.sweep{animation:sweep 5.5s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes cyc{0%{opacity:0;transform:translateY(8px)}5%{opacity:1;transform:translateY(0)}28%{opacity:1}33%{opacity:0}100%{opacity:0}}
+@keyframes sweep{from{transform:translateX(-360px)}to{transform:translateX(1560px)}}
+@media (prefers-reduced-motion:reduce){.e,.n,.t,.sweep{animation:none}.e{stroke-dasharray:none;opacity:.5}.t{opacity:0}.t1{opacity:1}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="320" fill="url(#bg)"/>
+<rect width="1200" height="320" fill="url(#glow)"/>
+<g><line class="e" x1="720" y1="58" x2="805" y2="128" style="animation-delay:-0.00s"/>
+<line class="e" x1="805" y1="128" x2="790" y2="232" style="animation-delay:-0.37s"/>
+<line class="e" x1="720" y1="58" x2="885" y2="78" style="animation-delay:-0.74s"/>
+<line class="e" x1="885" y1="78" x2="935" y2="178" style="animation-delay:-1.11s"/>
+<line class="e" x1="805" y1="128" x2="935" y2="178" style="animation-delay:-1.48s"/>
+<line class="e" x1="935" y1="178" x2="1000" y2="262" style="animation-delay:-1.85s"/>
+<line class="e" x1="885" y1="78" x2="1015" y2="92" style="animation-delay:-2.22s"/>
+<line class="e" x1="1015" y1="92" x2="1085" y2="160" style="animation-delay:-2.59s"/>
+<line class="e" x1="1085" y1="160" x2="1135" y2="56" style="animation-delay:-2.96s"/>
+<line class="e" x1="935" y1="178" x2="1085" y2="160" style="animation-delay:-0.33s"/>
+<line class="e" x1="1085" y1="160" x2="1130" y2="254" style="animation-delay:-0.70s"/>
+<line class="e" x1="1000" y1="262" x2="1130" y2="254" style="animation-delay:-1.07s"/>
+<line class="e" x1="790" y1="232" x2="870" y2="278" style="animation-delay:-1.44s"/>
+<line class="e" x1="870" y1="278" x2="1000" y2="262" style="animation-delay:-1.81s"/>
+<line class="e" x1="690" y1="150" x2="805" y2="128" style="animation-delay:-2.18s"/>
+<line class="e" x1="690" y1="150" x2="720" y2="58" style="animation-delay:-2.55s"/>
+<line class="e" x1="1050" y1="215" x2="1085" y2="160" style="animation-delay:-2.92s"/>
+<line class="e" x1="1050" y1="215" x2="1000" y2="262" style="animation-delay:-0.29s"/>
+<line class="e" x1="955" y1="34" x2="885" y2="78" style="animation-delay:-0.66s"/>
+<line class="e" x1="955" y1="34" x2="1015" y2="92" style="animation-delay:-1.03s"/>
+<line class="e" x1="935" y1="178" x2="1050" y2="215" style="animation-delay:-1.40s"/>
+<line class="e" x1="1135" y1="56" x2="1130" y2="254" style="animation-delay:-1.77s"/></g>
+<g><circle class="n" cx="720" cy="58" r="5.6" style="animation-delay:-0.00s"/>
+<circle class="n" cx="805" cy="128" r="4.2" style="animation-delay:-0.61s"/>
+<circle class="n" cx="790" cy="232" r="4.2" style="animation-delay:-1.22s"/>
+<circle class="n" cx="885" cy="78" r="5.6" style="animation-delay:-1.83s"/>
+<circle class="n" cx="935" cy="178" r="4.2" style="animation-delay:-2.44s"/>
+<circle class="n" cx="1000" cy="262" r="4.2" style="animation-delay:-3.05s"/>
+<circle class="n" cx="1015" cy="92" r="5.6" style="animation-delay:-0.26s"/>
+<circle class="n" cx="1085" cy="160" r="4.2" style="animation-delay:-0.87s"/>
+<circle class="n" cx="1135" cy="56" r="4.2" style="animation-delay:-1.48s"/>
+<circle class="n" cx="1130" cy="254" r="5.6" style="animation-delay:-2.09s"/>
+<circle class="n" cx="870" cy="278" r="4.2" style="animation-delay:-2.70s"/>
+<circle class="n" cx="690" cy="150" r="4.2" style="animation-delay:-3.31s"/>
+<circle class="n" cx="1050" cy="215" r="5.6" style="animation-delay:-0.52s"/>
+<circle class="n" cx="955" cy="34" r="4.2" style="animation-delay:-1.13s"/></g>
+<rect class="sweep" x="0" y="0" width="360" height="3" fill="url(#sw)"/>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="318.5" rx="17.5" fill="none" stroke="#2a3770" stroke-width="1.5"/>
+<text x="60" y="128" font-size="58" font-weight="800" fill="url(#ac)" letter-spacing="-1">Muhammad Ali Alam</text>
+<text x="62" y="176" font-size="26" font-weight="600" fill="#f4f6ff">AI Engineer  <tspan fill="#aab4e8">·</tspan>  MLOps  <tspan fill="#aab4e8">·</tspan>  Agentic AI</text>
+<rect x="62" y="196" width="64" height="4" rx="2" fill="url(#ac)"/>
+<g font-size="20" fill="#aab4e8">
+<text class="t t1" x="62" y="240">Reproducible ML, measured honestly.</text>
+<text class="t t2" x="62" y="240">From research prototype to a running service.</text>
+<text class="t t3" x="62" y="240">M.Sc. Computer Science · Embedded Systems · Uni Siegen</text>
+</g>
+</svg>
